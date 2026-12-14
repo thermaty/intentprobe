@@ -82,10 +82,6 @@ Status: all experiments (E1 to E5) and the sensitivity checks have been run.
 
 ## AI Usage Disclaimer
 
-We used an AI assistant (Claude, by Anthropic) in this project. It helped us to plan the study, write and
-review the code, write the documentation, analyse the results and edit the paper. It also wrote first
-drafts of some verdicts (H4a, H4b, H5a and H5b) and the first reading of the informal errors. The team
-agreed on the final verdicts and is responsible for the content.
+We used an AI assistant (Claude) to plan the first draft of the study and create a roadmap with checklists for each team member. It was later used to test and the review code and debugging. We used it also for reviewing the results and drawing conclusions/verdicts from them. The team agreed on the final verdicts and is responsible for all content. Finally, we used it for documentation.
 
-The Spanish prompts in `data/human/` were written by people. The guidelines did not allow AI tools or
-translators for them, apart from the Opus-MT draft that was corrected.
+The Spanish prompts in `data/human/` were corrected or written by people, without AI tools. The only automatic step was the first translation (Opus-MT).
