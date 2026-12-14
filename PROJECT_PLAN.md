@@ -37,7 +37,7 @@ Stage 4 was reserved for extensions. None was started.
 - **S5.1** Tables, Holm correction and verdicts.
 - **S5.2** Figures.
 - **S5.3** Error analysis and sensitivity checks (layer 14, no ambiguous twins).
-- **S5.4** Rerun of Table 2 in a fresh session.
+- **S5.4** Rerun of Table 2 in a fresh session, and the tag `results-v1` on the final results.
 
 ## Experiments
 

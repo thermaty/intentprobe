@@ -1,7 +1,7 @@
 # Results
 
 The team agreed on the verdicts. A rerun of Table 2 in a fresh Kaggle CPU session, from the saved
-predictions, gave identical files (S5.4).
+predictions, gave identical files (S5.4). The tag `results-v1` marks these results.
 
 One model (Llama-3.2-3B-Instruct, fp16), probes trained on English direct JBB prompts only (T-EN).
 Headline cell: logistic regression (LR) at P1 (last chat-template token), layer and threshold chosen
