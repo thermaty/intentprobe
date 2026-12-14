@@ -21,8 +21,7 @@ input has to be attached. The table only depends on the commit: the config pins 
 For the first `ipb-extract-3b` run, set `TESTS = "tests/test_extract_gpu.py"` (S2.1). The run stops if a
 test fails. Only one GPU is used.
 
-Every notebook needs internet on and the secrets `HF_TOKEN` and `GITHUB_TOKEN` attached
-(Add-ons → Secrets).
+Every notebook needs internet on and the secret `HF_TOKEN` attached (Add-ons → Secrets).
 
 ## Artifacts are .tar files on Google Drive
 

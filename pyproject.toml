@@ -23,12 +23,12 @@ dependencies = [
     "datasets>=3.0",
     "matplotlib>=3.8",
     "pyyaml>=6.0",
+    "torch>=2.4",  # the MLP probe runs on CPU; on Kaggle the version of the image stays
 ]
 
 [project.optional-dependencies]
-# Needed only for GPU steps (extraction, embeddings, MT drafts). torch comes from the Kaggle image.
+# Needed only for GPU steps (extraction, embeddings, MT drafts).
 model = [
-    "torch>=2.4",
     "transformers==5.23.0",
     "accelerate>=1.0",  # pinned in requirements.lock (S0.1); shipped by the Kaggle image
     "sentencepiece>=0.2",  # MarianMT tokenizer for the opus-mt drafts

@@ -20,9 +20,14 @@ Local (CPU: data building, probes, tables, tests). Python ≥ 3.11; Kaggle uses 
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
+pip install torch --index-url https://download.pytorch.org/whl/cpu   # optional: smaller, CPU only
 pip install -e ".[dev]"            # add ",model" for transformers (GPU steps)
 pytest && ruff check . && ruff format --check .
 ```
+
+The MLP probe needs torch, so it is installed with the package. The full test run takes about 10 minutes.
+Some tests are skipped when something is missing: transformers (`.[dev,model]`), access to the Llama
+tokenizer on Hugging Face, or a GPU.
 
 Kaggle (GPU steps): copy [notebooks/kaggle/runner_template.ipynb](notebooks/kaggle/runner_template.ipynb),
 set its parameters cell, add the `HF_TOKEN` secret, then *Save Version → Save & Run All*.
